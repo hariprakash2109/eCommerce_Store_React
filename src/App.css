@@ -1,0 +1,88 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px 20px;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+select, button {
+  padding: 8px 14px;
+  margin: 8px 0;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Horizontal Product Layout */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.product {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  background-color: #fff;
+  text-align: center;
+}
+
+
+.product h4 {
+  margin: 10px 0 5px;
+  color: #222;
+}
+
+.product p {
+  margin: 0 0 10px;
+}
+
+.total {
+  font-size: 18px;
+  font-weight: bold;
+  color: #444;
+  margin-top: 15px;
+}
+
+.currency-select {
+  margin-bottom: 20px;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+/* Optional: Responsive Fix */
+@media (max-width: 768px) {
+  .product {
+    width: 100%;
+  }
+}
